@@ -1,12 +1,37 @@
-<h1 align="center">Hi, I'm Muhammad Ans</h1>
+# Hi, I'm Muhammad Ans 👋
 
-- 🔭 I’m currently working as Co-Founder @innovaxel.
+**Technology & AI Transformation Consultant · Solutions Architect · Digital Product Strategist · Co-Founder & Director at [Innovaxel](https://x.com/innovaxel)**
 
-- 👯 I’m looking to collaborate on **open-source projects and AI**
+Based in Lahore, Pakistan (UTC+5). Since 2020, I've been co-founding and building digital products, custom software, and AI-enabled systems—bridging business strategy, software architecture, and hands-on engineering.
 
-- 📫 Reach me out at **ans@innovaxel.com**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://codepen.io/mohdanss" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codepen.svg" alt="mohdanss" height="30" width="40" /></a><a href="https://dev.to/mohdanss" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/devto.svg" alt="mohdanss" height="30" width="40" /></a><a href="https://linkedin.com/in/mohdans" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mohdans" height="30" width="40" /></a><a href="https://codesandbox.com/mohdans" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="mohdans" height="30" width="40" /></a>
-</p>
+### What I Work On
+- **Technology Strategy & Architecture** — System & application architecture, API integrations, software modernisation, build-vs-buy decisions, and technical due diligence
+- **AI Transformation & Automation** — LLM & agent workflow integration, human-in-the-loop systems, and business process automation
+- **Digital Product Consulting** — Product discovery, MVP & SaaS architecture, feasibility, and technical delivery oversight
+- **Fractional Technology Leadership** — Engineering governance, technical decision-making, and architecture reviews for international teams
+
+---
+
+### Selected Projects
+- **Objekt** — 3D product configuration platform built for the Australian market (`React`, `Three.js`, `Django REST Framework`, `PostgreSQL`, `Redis`, `Celery`, `Docker`)
+- **Plancraft** — Modular-home design platform featuring 2D/3D configuration, construction workflows, and indicative pricing
+- **Social Studio** — AI-assisted content production platform with agent workflows and human-in-the-loop approval
+- **Also built across:** EdTech (**Aqlim**), monitoring & observability (**Signal**), HR & business operations (**Peopleance**), investment marketplaces (**Investarr**), and healthcare marketplaces (**Find Surrogate**)
+
+---
+
+### Tech Stack
+- **Languages:** Python, TypeScript, JavaScript, SQL
+- **Frontend:** React, Next.js, Tailwind CSS, Three.js
+- **Backend:** Django, Django REST Framework, Node.js, Express
+- **Data & Async:** PostgreSQL, MySQL, Redis, SQLite, Celery
+- **Infrastructure:** AWS, Docker, Nginx, GitHub Actions, CI/CD
+- **AI & Automation:** LLM integration, agent workflows, human-in-the-loop automation
+
+---
+
+### Connect
+- **LinkedIn:** [linkedin.com/in/mohdans](https://www.linkedin.com/in/mohdans)
+- **X:** [@mo_ansio](https://x.com/mo_ansio) · Company: [@innovaxel](https://x.com/innovaxel)
